@@ -1,0 +1,6 @@
+source,start_seconds,end_seconds,clip_seconds,output
+0 sec to 50 sec.mpeg,0,50,50,cuts/0 sec to 50 sec.mp3
+0 sec to 66 sec.mp4,0,66,66,cuts/0 sec to 66 sec.mp3
+0 to 44 sec.mpeg,0,44,44,cuts/0 to 44 sec.mp3
+17 sec to 65 sec.mpeg,17,65,48,cuts/17 sec to 65 sec.mp3
+7 sec to 44 sec.mpeg,7,44,37,cuts/7 sec to 44 sec.mp3
